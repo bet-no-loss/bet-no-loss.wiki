@@ -1,7 +1,7 @@
 
 # Ganache
 
-* [Install Ganache](https://www.trufflesuite.com/docs/ganache) to run a local test Ethereum Node
+* [Install Ganache](https://www.trufflesuite.com/docs/ganache). This program runs a local Ethereum Node for testing purpose and you can configure it via UI.
 * Launch Ganache
     * Click the **`New Workspace`** button
         > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-1.png)
