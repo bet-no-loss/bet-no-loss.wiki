@@ -1,0 +1,11 @@
+
+# Ganache
+
+* [Install Ganache](https://www.trufflesuite.com/docs/ganache) to run a local test Ethereum Node
+* Launch Ganache
+    * Click the **`New Workspace`** button
+        > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-1.png)
+    * Click the **`Workspace`** tab and give it a meaningful **name**
+        > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-2.png)
+    * Click the **`Chain`** tab then select the **`Petersburg`** hard fork
+        > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-3.png)
