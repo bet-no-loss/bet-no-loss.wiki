@@ -1,2 +1,2 @@
-[Home](Home)
-[Dev](Dev)
+* [Home](Home)
+* [Dev](Dev)
