@@ -21,7 +21,7 @@ It uses an action named [compile-mermaid-markdown-action](https://github.com/nee
 - For each Mardown file containing Mermaid diagrams
     - Build an SVG image (visual representation of the diagram) out of the Mermaid code block (textual representation) 
     - Store the generated image(s) in `doc/img`
-    - Update the Markdown file to add a link to generated SVG image next to the Mermaid code block
-    - commit both the updated Markdown file(s) and generated SVG image(s)
+    - Update the Markdown file to add a link to generated SVG image next to the corresponding Mermaid code block
+    - Commit both the updated Markdown file(s) and generated SVG image(s)
 
 This **does not work** however for Markdown files **in the wiki**.
