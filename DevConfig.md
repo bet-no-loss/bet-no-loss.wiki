@@ -9,6 +9,5 @@
         > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-2.png)
     * Click the **`Network`** tab then set:
         * **`Port Number`** to  `7545`
-        * `Network Id`** to `5777`
-    * Click the **`Chain`** tab then select the **`Petersburg`** hard fork
-        > ![Click new workspace button](https://github.com/bet-no-loss/bet-no-loss/wiki/img/ganache-new_workspace-3.png)
+        * **`Network Id`** to `5777`
+    * Click the **`Chain`** tab then select the hardfork **`Istambul`** 
