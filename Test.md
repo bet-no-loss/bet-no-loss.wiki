@@ -1,0 +1,1 @@
+[Tests Descriptions](https://github.com/bet-no-loss/bet-no-loss/blob/master/doc/tests_explication.md)
